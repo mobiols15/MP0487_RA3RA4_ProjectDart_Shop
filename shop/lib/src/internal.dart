@@ -65,7 +65,7 @@ double calculateFinalTotal(double subtotal, double discountAmount) {
 /// [productId] The ID of the product to find
 /// Returns the Product if found, null otherwise
 Product? findProductById(List<Product> catalog, int productId) {
-  if (productId >= 1 && productId <= catalog.length) {
+  if (productId >= 1 && productId <= catalog.length-1) {
     return catalog[productId];
   }
   return null;
